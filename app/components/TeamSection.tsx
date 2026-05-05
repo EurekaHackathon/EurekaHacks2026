@@ -51,7 +51,7 @@ const TEAM: TeamMember[] = [
     name: "Eason Huang",
     role: "Logistics",
     description:
-      "The best product manager anyone could ask for, except maybe for himself.",
+    "The best product manager anyone could ask for, except maybe for himself.",
     image: "/team/Eason.png",
     superpower: "PR commenting",
     supercolor: "#E5A212",
@@ -63,6 +63,14 @@ const TEAM: TeamMember[] = [
     image: "/team/Fiona.png",
     superpower: "Linkedin Final Boss",
     supercolor: "#5e02aeff",
+  },
+  {
+    name: "Jamie Peacock",
+    role: "Programmer and Logistics",
+    description: "yippeeee :D",
+    image: "/team/Jamie.png",
+    superpower: "uhh I have pretty average speed is that a superpower",
+    supercolor: "#54a7ffff",
   },
   {
     name: "Jenny Jin",
