@@ -21,6 +21,17 @@ export default function Footer() {
             </span>
           </Link>
           <p>Copyright © EurekaHACKS 2026</p>
+          <p className="text-white/50 text-xs">
+            Site by{" "}
+            <a
+              href="https://easonhuang.dev"
+              target="_blank"
+              rel="author noopener"
+              className="hover:text-white transition-colors underline-offset-2 hover:underline"
+            >
+              Eason Huang
+            </a>
+          </p>
         </div>
         
         {/* Connect With Us */}
