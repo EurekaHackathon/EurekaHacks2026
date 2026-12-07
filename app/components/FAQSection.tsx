@@ -43,7 +43,7 @@ const faqData: FAQItem[] = [
   {
     question: "How do I register?",
     answer:
-      "Registration for EurekaHacks is now open! Apply now on our website! Check our website and social media for updates on registration dates and deadlines.",
+      "Registration is currently closed. Check back soon for updates on registration dates and deadlines.",
   },
   {
     question: "What's in it for me?",
