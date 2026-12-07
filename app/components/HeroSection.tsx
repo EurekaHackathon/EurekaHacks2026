@@ -158,11 +158,13 @@ export default function HeroSection() {
           May 1st-2nd, Waterloo Accelerator Centre
         </p>
 
-        <Link href="/dashboard" className="cursor-pointer">
-          <button className="mt-8 px-8 py-3 bg-[#fff081] text-secondary-950 rounded-xl font-freeman text-xl tracking-wider transition-all duration-300 hover:scale-105 hover:bg-[#f5ffad] hover:shadow-[0_0_20px_rgba(255,240,129,0.4)] active:scale-95 cursor-pointer">
-            APPLY NOW
-          </button>
-        </Link>
+        <button
+          type="button"
+          disabled
+          className="mt-8 cursor-not-allowed rounded-xl bg-zinc-700 px-8 py-3 font-freeman text-xl tracking-wider text-zinc-100"
+        >
+          Check back soon...
+        </button>
 
         {message && (
           <p className={`email-message ${isError ? "error" : "success"}`}>
