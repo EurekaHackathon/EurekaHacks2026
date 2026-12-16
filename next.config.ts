@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
       {
         source: "/sponsorship-package.pdf",
         destination:
-          "https://eurekahacks-sponsorship-package.eurekahacks.workers.dev/sponsorship-package-2027-c4c023dfb7d5.pdf",
+          "https://assets.eurekahacks.ca/sponsorship-package.pdf",
       },
     ];
   },
